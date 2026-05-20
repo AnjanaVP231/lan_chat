@@ -1,0 +1,23 @@
+# LAN Chat — Requirements
+# ========================
+# All dependencies are from the Python Standard Library.
+# No pip install needed! Requires Python 3.10+
+#
+# Standard library modules used:
+#   socket      — TCP networking
+#   threading   — multi-client handling + background receive thread
+#   tkinter     — GUI framework
+#   json        — message serialization protocol
+#   queue       — thread-safe event passing (GUI ↔ network)
+#   datetime    — message timestamps
+#   logging     — server/client logging
+#   argparse    — server CLI arguments
+#   base64      — file transfer encoding
+#   re          — input validation
+#   os, sys     — file paths, platform detection
+#   time        — typing indicator rate limiting
+#   webbrowser  — opening links
+#   winsound    — Windows notification sound
+
+# If you want to run the optional test suite:
+# pytest>=7.0

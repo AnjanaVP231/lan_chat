@@ -1,0 +1,6 @@
+{"type": "chat", "username": "cd", "message": "hi", "timestamp": "12:55:32"}
+{"type": "chat", "username": "cd", "message": "hi", "timestamp": "12:55:32"}
+{"type": "private", "username": "cd", "to": "ab", "message": "hello", "timestamp": "12:55:40"}
+{"type": "private", "username": "cd", "to": "ab", "message": "hello", "timestamp": "12:55:40"}
+{"type": "chat", "username": "ab", "message": "\ud83d\udc4b", "timestamp": "12:56:10"}
+{"type": "chat", "username": "ab", "message": "\ud83d\udc4b", "timestamp": "12:56:10"}
